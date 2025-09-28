@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Persona Club Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo-wrap">
+      <!-- Make sure logo.jpg is the Persona Club logo you uploaded -->
+      <img src="logo.jpg" alt="Persona Club Logo" class="logo" />
+    </div>
+    <h1>Persona Club Registration</h1>
+    <p class="tagline">The Personality Grooming Club</p>
+  </header>
+
+  <main>
+    <form class="registration-form" action="#" method="post" novalidate>
+      <label>
+        Name
+        <input type="text" name="name" placeholder="Enter your name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" placeholder="Enter your email" required />
+      </label>
+
+      <label>
+        Phone Number
+        <input type="tel" name="phone" pattern="[0-9]{10}"
+               placeholder="Enter 10-digit number" required />
+      </label>
+
+      <label>
+        Year of Study
+        <select name="year" required>
+          <option class="option" value="">--Select--</option>
+          <option class="option">1st Year</option>
+          <option class="option">2nd Year</option>
+          <option class="option">3rd Year</option>
+          <option class="option">4th Year</option>
+        </select>
+      </label>
+
+      <label>
+        Club Interest
+        <textarea name="interest" rows="3"
+                  placeholder="Tell us about your interest" required></textarea>
+      </label>
+
+      <button type="submit">Register</button>
+    </form>
+  </main>
+</body>
+</html>
